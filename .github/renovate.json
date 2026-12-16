@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "configMigration": true,
   "extends": [
     "config:recommended",
     ":semanticCommits",
@@ -16,7 +17,6 @@
   "prCreation": "not-pending",
   "prHourlyLimit": 2,
   "rebaseWhen": "behind-base-branch",
-  "gitIgnoredAuthors": ["ugurcancaykara@users.noreply.github.com"],
   "packageRules": [
     {
       "description": "Automerge patch updates for Helm charts",
