@@ -1,3 +1,8 @@
+## 1.1.1
+
+- Promotes 1.1.0 to the stable channel. Templates, default values and images are those of 1.1.0: agent `v3.2.0` and the network monitor chart `kubeadapt-k8s-pulse` 1.1.0. Read the 1.1.0 notes below when you come from 1.0.9.
+- Auto-upgrade reaches 1.1.1 from 1.1.0 and 1.0.9. Installs on 1.0.8 auto-upgrade to 1.0.9 first; installs on 1.0.0 to 1.0.7 need one manual `helm upgrade` (see 1.0.9). An install with `agent.autoUpgrade.policy=patch` stays on its minor release.
+
 ## 1.1.0
 
 - Deploys agent `v3.2.0` and the network monitor chart `kubeadapt-k8s-pulse` 1.1.0, which runs network monitor `v3.2.0`. Earlier network monitor images attach to each pod's network interface by replacing the classic tc filter at priority 1, handle 1, the slot where some CNI plugins and network policy agents keep their own filter; `v3.2.0` adds its own filter instead. The chart refuses network monitor image tags older than `v3.2.0`.
